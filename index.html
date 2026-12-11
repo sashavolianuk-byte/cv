@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sasha Volianuk CV</title>
+<meta name="claude:search" content="A dark one-page portfolio for an SMM and community manager in iGaming and Web3. Visitors scroll a large-type hero, a scrolling ticker of key figures, an about block with stats, a year-by-year experience timeline, case studies with situation, actions and results, skills and contact links. Light white and pale-blue page with coral and blue accents, like a modern personal portfolio or resume landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, direct, numbers-first portfolio of a community builder
+   IDEA: a live community channel: ticker of activity, posts, members, receipts of work
+   PICTURE: huge name type with an orbit of member avatars and a floating channel post card
+   COLOUR and TYPE: white and pale-blue ground, coral dominant accent, electric blue support; Unbounded + Inter
+   LAYOUT: full-bleed dark bands, marquee strips between sections, content up to 1180px */
+:root{color-scheme:light;--bg:#ffffff;--bg2:#f3f5fc;--card:#ffffff;--ink:#14172a;--mute:#5b6280;--line:#e3e7f3;--cor:#ff5a3c;--blu:#3554f0;--chip:#eef1fb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.06;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.4vw,50px);margin-bottom:12px}
+.kick{color:var(--cor);font-weight:600;font-size:15px;margin-bottom:10px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid transparent;font-size:15px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.bp{background:var(--cor);color:#fff}.bs{border-color:var(--line);background:var(--card)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blu);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-family:Unbounded,sans-serif;font-weight:700;text-decoration:none}
+.logo b{color:var(--cor)}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:inline-block;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:14px;color:var(--mute)}
+nav ul a:hover{color:var(--ink);background:var(--card)}
+@media(max-width:600px){nav ul a{padding:6px 8px;font-size:13px}}
+</style>
+<nav><div class="wrap"><a class="logo" href="#top">Sasha Volianuk<b>.</b></a>
+<ul><li><a href="#about">About</a></li><li><a href="#how">Approach</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#cases">Cases</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;padding-top:clamp(48px,7vw,96px)}
+.hero::before{content:"";position:absolute;width:780px;height:780px;right:-220px;top:-260px;background:radial-gradient(closest-side,rgba(74,107,255,.18),transparent);pointer-events:none}
+.hero::after{content:"";position:absolute;width:620px;height:620px;left:-260px;bottom:-320px;background:radial-gradient(closest-side,rgba(255,90,60,.14),transparent);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,48px);align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);margin-bottom:24px}
+.status i{width:8px;height:8px;border-radius:50%;background:#2fd37a;box-shadow:0 0 0 4px rgba(47,211,122,.2)}
+.hero h1{font-size:clamp(46px,8.4vw,108px);font-weight:800;letter-spacing:-.02em;line-height:.95}
+.hero h1 span{color:var(--cor)}
+.role{font-size:clamp(18px,2vw,22px);margin:22px 0 10px;font-weight:500}
+.hero p{color:var(--mute);max-width:52ch;font-size:17px;margin:0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.pic{position:relative;aspect-ratio:1/1;width:100%;max-width:460px;justify-self:end}
+.pic svg{width:100%;height:100%;display:block}
+.spin{transform-origin:220px 220px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.down{display:block;width:44px;height:44px;margin:48px auto 0;border:1px solid var(--line);border-radius:50%;text-align:center;line-height:42px;text-decoration:none;color:var(--mute)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.pic{justify-self:center;max-width:360px}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+ <div>
+  <div class="status"><i></i>Open to remote roles</div>
+  <h1>Sasha<br>Volianuk<span>.</span></h1>
+  <div class="role">Senior SMM &amp; Community Manager · iGaming · Web3</div>
+  <p>I build and run communities for casino, sweepstakes and crypto brands, and connect social activity to product results.</p>
+  <div class="ctas"><a class="btn bp" href="#cases">See my work</a><a class="btn bs" href="#contact">Contact me</a></div>
+ </div>
+ <div class="pic" aria-hidden="true">
+  <svg viewBox="0 0 440 440">
+   <defs><filter id="sh"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1a2fa6" flood-opacity=".18"/></filter>
+   <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f4ff"/></linearGradient></defs>
+   <circle cx="220" cy="220" r="190" fill="none" stroke="#dfe4f5" stroke-width="1.5"/>
+   <circle cx="220" cy="220" r="130" fill="none" stroke="#dfe4f5" stroke-width="1.5" stroke-dasharray="3 7"/>
+   <g class="spin" id="orbit"></g>
+   <g filter="url(#sh)">
+    <rect x="110" y="120" width="220" height="200" rx="24" fill="url(#cg)" stroke="#dfe4f5"/>
+    <circle cx="140" cy="150" r="14" fill="#ff5a3c"/><rect x="164" y="141" width="90" height="8" rx="4" fill="#14172a"/><rect x="164" y="154" width="56" height="6" rx="3" fill="#aab3d6"/>
+    <rect x="126" y="178" width="188" height="70" rx="14" fill="#4a6bff"/>
+    <rect x="140" y="192" width="104" height="9" rx="4.5" fill="#fff"/><rect x="140" y="208" width="76" height="7" rx="3.5" fill="rgba(255,255,255,.65)"/>
+    <rect x="140" y="224" width="62" height="14" rx="7" fill="#ff5a3c"/>
+    <circle cx="286" cy="213" r="18" fill="#ff5a3c"/><circle cx="286" cy="213" r="11" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <g font-family="Inter" font-size="11" font-weight="600" fill="#14172a">
+     <rect x="126" y="262" width="52" height="24" rx="12" fill="#eef1fb"/><circle cx="140" cy="274" r="5" fill="#ff5a3c"/><text x="150" y="278">48</text>
+     <rect x="184" y="262" width="52" height="24" rx="12" fill="#eef1fb"/><circle cx="198" cy="274" r="5" fill="#4a6bff"/><text x="208" y="278">31</text>
+     <rect x="242" y="262" width="52" height="24" rx="12" fill="#eef1fb"/><circle cx="256" cy="274" r="5" fill="#ffc53d"/><text x="266" y="278">17</text>
+    </g>
+   </g>
+   <g><rect x="250" y="82" width="112" height="32" rx="16" fill="#14172a"/><circle cx="270" cy="98" r="6" fill="#2fd37a"/><text x="282" y="102" font-family="Inter" font-size="12" font-weight="600" fill="#fff">+1 joined</text></g>
+  </svg>
+ </div>
+</div><a class="down" href="#about" aria-label="Scroll to about">↓</a></header>
+
+<style>
+.tick{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:18px 0}
+.tick .row{display:flex;width:max-content;animation:mq 40s linear infinite}
+.tick span{font-family:Unbounded,sans-serif;font-size:clamp(16px,2vw,22px);font-weight:500;padding:0 28px;white-space:nowrap}
+.tick span b{color:var(--cor);font-weight:700}
+.tick span::after{content:"✦";color:var(--blu);margin-left:56px}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="tick" aria-label="Key figures"><div class="row" id="tk"></div></div>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about p{font-size:17px;color:var(--mute);margin:0 0 14px;max-width:58ch}
+.about p strong{color:var(--ink);font-weight:600}
+.nums{display:grid;gap:14px}
+.num{display:flex;align-items:baseline;gap:18px;padding:22px 24px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.num b{font-family:Unbounded,sans-serif;font-size:clamp(36px,5vw,54px);line-height:1;color:var(--ink);flex:none}
+.num b i{font-style:normal;color:var(--cor)}
+.num span{color:var(--mute)}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about band" id="about"><div class="wrap">
+ <div>
+  <div class="kick">About</div>
+  <h2>I build communities. The work shows it.</h2>
+  <p>I've been in social media and community management since 2018. <strong>The last two years were in-house iGaming</strong>: a US sweepstakes casino and a multi-GEO casino project across Asia, LATAM, Europe and MENA.</p>
+  <p>Before that, <strong>four years in Web3 and crypto</strong>: DAO and blockchain communities on Telegram and Discord, bot campaigns, AMAs and ambassador programs.</p>
+  <p>I cover the whole cycle: strategy, content, acquisition and retention campaigns, moderation, player support and tracking social against product metrics.</p>
+  <p>I work close to the product. I don't judge a channel by likes. I judge it by what it brings to the business: clicks, active sessions, deposits and players who come back. I sit with media buying, design, CRM and BI teams, so a social campaign is a part of the funnel and not a separate world.</p>
+  <p>High-risk verticals are my home ground. I know the rules of casino and crypto platforms, how to talk about bonuses without breaking them, and how to keep a community calm when withdrawals are delayed or a token drops.</p>
+ </div>
+ <div class="nums">
+  <div class="num"><b>8<i>+</i></b><span>years in SMM and community management</span></div>
+  <div class="num"><b>300K<i>+</i></b><span>community members across crypto and iGaming projects</span></div>
+  <div class="num"><b>5</b><span>GEO regions: USA, Europe, Asia, LATAM, MENA</span></div>
+ </div>
+</div></section>
+
+<style>
+.vert{border-top:1px solid var(--line)}
+.vg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.vc svg{display:block;width:100%;height:auto;aspect-ratio:16/8}
+.vc .tx{padding:24px 28px 28px}
+.vc h3{font-size:22px;font-weight:500;margin-bottom:10px}
+.vc p{color:#3b4160;margin:0 0 12px;font-size:15.5px}
+.vc ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px;display:grid;gap:4px}
+@media(max-width:820px){.vg{grid-template-columns:1fr}}
+</style>
+<section class="vert band" id="verticals"><div class="wrap">
+ <div class="kick">Verticals</div>
+ <h2>Two worlds I know from the inside</h2>
+ <div class="vg">
+  <article class="vc">
+   <svg viewBox="0 0 640 320" aria-hidden="true">
+    <rect width="640" height="320" fill="#fff1ec"/><circle cx="520" cy="60" r="160" fill="#ff5a3c" opacity=".16"/><circle cx="90" cy="300" r="120" fill="#ffc53d" opacity=".08"/>
+    <g transform="translate(150 60)">
+     <rect x="0" y="0" width="340" height="200" rx="28" fill="#ff5a3c"/><rect x="0" y="170" width="340" height="30" rx="0" fill="#d9401f"/><rect x="0" y="0" width="340" height="200" rx="28" fill="none" stroke="#ffb3a3" stroke-width="2" opacity=".5"/>
+     <g id="reels"></g>
+     <rect x="18" y="86" width="304" height="4" fill="#ffc53d" opacity=".9"/>
+    </g>
+    <g transform="translate(490 210)"><rect x="0" y="0" width="16" height="80" rx="8" fill="#e0b8ad"/><circle cx="8" cy="0" r="18" fill="#ffc53d"/><circle cx="2" cy="-6" r="6" fill="#fff" opacity=".5"/></g>
+    <g id="chipsS"></g>
+   </svg>
+   <div class="tx"><h3>iGaming and sweepstakes</h3>
+    <p>Two years in-house on casino products: a US sweepstakes casino portfolio and a multi-GEO casino across Asia, LATAM, Europe and MENA.</p>
+    <ul><li>Bonus and promo campaigns that follow platform rules</li><li>Acquisition and retention content tied to deposits</li><li>Player support and calm handling of redemption questions</li><li>Close work with media buying, CRM and BI</li></ul></div>
+  </article>
+  <article class="vc">
+   <svg viewBox="0 0 640 320" aria-hidden="true">
+    <rect width="640" height="320" fill="#eaf0ff"/><circle cx="120" cy="60" r="170" fill="#4a6bff" opacity=".2"/><circle cx="560" cy="300" r="120" fill="#2fd37a" opacity=".08"/>
+    <g id="chain"></g>
+   </svg>
+   <div class="tx"><h3>Web3 and crypto</h3>
+    <p>Four years with DAO, blockchain and crypto betting projects, mostly on Telegram, Discord and X. Communities where members are also users, holders and critics.</p>
+    <ul><li>Telegram and Discord communities from launch to retention</li><li>Bot campaigns, quests, referrals and point systems</li><li>AMAs, ambassador programs and KOL partnerships</li><li>Moderation and trust during launches and market drops</li></ul></div>
+  </article>
+ </div>
+</div></section>
+
+<style>
+.how{background:var(--bg2);border-top:1px solid var(--line)}
+.hg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.step svg{width:56px;height:56px;display:block;margin-bottom:16px}
+.step h3{font-size:17px;font-weight:500;margin-bottom:8px}
+.step p{margin:0;color:var(--mute);font-size:15px}
+.how .lead{color:var(--mute);max-width:62ch;font-size:17px;margin:0}
+@media(max-width:960px){.hg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hg{grid-template-columns:1fr}}
+</style>
+<section class="how band" id="how"><div class="wrap">
+ <div class="kick">Approach</div>
+ <h2>How I work</h2>
+ <p class="lead">Every project starts the same way, whether it's a casino brand entering a new market or a DAO preparing a launch.</p>
+ <div class="hg">
+  <div class="step"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="16" fill="#eef1fb"/><circle cx="25" cy="25" r="11" fill="none" stroke="#ff5a3c" stroke-width="3.5"/><path d="M33 33l9 9" stroke="#ff5a3c" stroke-width="4" stroke-linecap="round"/></svg><h3>Audit</h3><p>I look at the channels, the audience and the competitors: what's posted, what people react to, where the funnel leaks.</p></div>
+  <div class="step"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="16" fill="#eef1fb"/><rect x="14" y="14" width="28" height="30" rx="5" fill="none" stroke="#4a6bff" stroke-width="3.5"/><path d="M20 24h16M20 31h16M20 38h9" stroke="#4a6bff" stroke-width="3" stroke-linecap="round"/></svg><h3>Strategy</h3><p>Content pillars, formats, posting rhythm and goals per channel. Acquisition and retention get separate plans.</p></div>
+  <div class="step"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="16" fill="#eef1fb"/><path d="M18 38c4-14 12-22 22-24-2 10-10 18-24 22z" fill="#ffc53d"/><circle cx="32" cy="24" r="3.5" fill="#22263a"/><path d="M16 40l-3 5 5-3" stroke="#ff5a3c" stroke-width="3" stroke-linecap="round" fill="none"/></svg><h3>Launch</h3><p>Campaigns, giveaways, bot mechanics and promos go live with design and marketing. The community gets daily attention.</p></div>
+  <div class="step"><svg viewBox="0 0 56 56"><rect width="56" height="56" rx="16" fill="#eef1fb"/><rect x="14" y="30" width="7" height="12" rx="2" fill="#2fd37a"/><rect x="25" y="22" width="7" height="20" rx="2" fill="#2fd37a"/><rect x="36" y="14" width="7" height="28" rx="2" fill="#2fd37a"/></svg><h3>Measure</h3><p>Engagement, clicks, sessions and deposits feed back into the plan. What works gets more budget, what doesn't gets cut.</p></div>
+ </div>
+</div></section>
+
+<style>
+.tlb{background:var(--bg2);border-top:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 36px}
+.filters button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.yr{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;padding-top:8px}
+.yr+.yr{border-top:1px solid var(--line);padding-top:28px;margin-top:20px}
+.yr h3{font-size:clamp(28px,3.4vw,40px);color:var(--line);-webkit-text-stroke:1.5px #b9c2e6}
+.jobs{display:grid;gap:14px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px;transition:border-color .2s}
+.job:hover{border-color:#b9c2e6;box-shadow:0 10px 30px rgba(30,45,120,.08)}
+.jt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.jt h4{font-family:Unbounded,sans-serif;font-size:17px;margin:0;font-weight:500}
+.dates{font-size:14px;color:var(--mute);white-space:nowrap}
+.co{display:flex;align-items:center;gap:10px;margin:8px 0 12px;font-weight:600}
+.co i{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;font:700 12px Unbounded,sans-serif;font-style:normal;color:#fff;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chips span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--mute)}
+.job ul{margin:0;padding-left:18px;display:grid;gap:4px;color:#3b4160}
+.job li{font-size:15px}
+.fo{margin:0 0 10px;font-size:15.5px;color:var(--ink)}
+.st{font-size:14px;color:var(--mute);margin-bottom:14px}.st b{color:var(--blu);margin-right:6px}
+.lb{margin:0 0 6px;font-size:13px;color:var(--blu);font-weight:600}
+.jr{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}.jr .lb{color:var(--cor)}
+@media(max-width:640px){.yr{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="tlb band" id="timeline"><div class="wrap">
+ <div class="kick">Experience</div>
+ <h2>Where I've been</h2>
+ <div class="filters" role="group" aria-label="Filter by vertical"><button data-f="all" aria-pressed="true">All</button><button data-f="igaming" aria-pressed="false">iGaming</button><button data-f="web3" aria-pressed="false">Web3</button><button data-f="agency" aria-pressed="false">Agency</button></div>
+ <div id="tl"></div>
+</div></section>
+
+<style>
+.cases .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.case{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:0 0 28px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.case>*:not(svg){margin-inline:28px}
+.case>svg{display:block;width:100%;height:auto;aspect-ratio:16/7}
+.ctags{display:flex;flex-wrap:wrap;gap:6px}
+.ctags span{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.ctags span:first-child{background:var(--cor);border-color:var(--cor);color:#fff}
+.case h3{font-size:20px;font-weight:500;line-height:1.2}
+.case h5{margin:0 0 4px;font-size:13px;color:var(--blu);font-weight:600}
+.case p{margin:0;color:#3b4160;font-size:15px}
+.case .r{margin-top:auto;padding-top:14px;border-top:1px dashed var(--line)}
+.case .r h5{color:var(--cor)}
+@media(max-width:820px){.cases .grid{grid-template-columns:1fr}}
+</style>
+<section class="cases band" id="cases"><div class="wrap">
+ <div class="kick">Cases</div>
+ <h2>What I've built</h2>
+ <div class="grid" id="cs"></div>
+</div></section>
+
+<style>
+.sk{background:var(--bg2);border-top:1px solid var(--line)}
+.skg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.grp h3{font-size:15px;margin-bottom:12px;font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font-size:14px;padding:5px 12px;border-radius:999px;background:var(--chip)}
+.meta2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.lang{display:grid;gap:8px}.lang div{display:flex;justify-content:space-between;gap:12px}.lang span{color:var(--mute)}
+@media(max-width:820px){.skg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.skg,.meta2{grid-template-columns:1fr}}
+</style>
+<section class="sk band" id="skills"><div class="wrap">
+ <div class="kick">Skills</div>
+ <h2>Tools of the trade</h2>
+ <div class="skg" id="sk"></div>
+ <div class="meta2">
+  <div class="grp"><h3>Education</h3><b>Bachelor's Degree in Economics</b><div style="color:var(--mute)">Ternopil Academy of National Economy · 2018 – 2022</div></div>
+  <div class="grp"><h3>Languages</h3><div class="lang"><div><b>Ukrainian</b><span>Native</span></div><div><b>Russian</b><span>Fluent</span></div><div><b>English</b><span>Professional working</span></div><div><b>Polish</b><span>Elementary</span></div></div></div>
+ </div>
+</div></section>
+
+<style>
+.contact{position:relative;overflow:hidden;text-align:center}
+.contact::before{content:"";position:absolute;inset:auto 0 -340px;margin:auto;width:900px;height:600px;background:radial-gradient(closest-side,rgba(255,90,60,.14),transparent);pointer-events:none}
+.contact .wrap{position:relative}
+.contact h2{font-size:clamp(36px,6vw,72px)}
+.contact p{color:var(--mute);max-width:50ch;margin:16px auto 30px;font-size:17px}
+.contact .ctas{justify-content:center}
+footer{text-align:center;font-size:13px;color:var(--mute);padding:24px 16px;border-top:1px solid var(--line)}
+</style>
+<section class="contact band" id="contact"><div class="wrap">
+ <div class="kick">Contact</div>
+ <h2>Let's work together</h2>
+ <p>Open to remote SMM and community roles in iGaming, sweepstakes and Web3. The fastest way to reach me is LinkedIn.</p>
+ <div class="ctas"><a class="btn bp" href="https://www.linkedin.com/in/sasha-volianuk-213660237/">Message me on LinkedIn</a></div>
+ <p style="font-size:14px;margin-top:16px">linkedin.com/in/sasha-volianuk-213660237</p>
+</div></section>
+<footer>Sasha Volianuk · Ternopil, Ukraine · Remote · 2026</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tk=[["8+","years in SMM"],["300K+","community members"],["5","GEO regions"],["iGaming","Sweepstakes"],["Web3","DAO & crypto"],["Telegram","Discord"],["Acquisition","Retention"]];
+const one=tk.map(([a,b])=>`<span><b>${esc(a)}</b> ${esc(b)}</span>`).join('');
+document.getElementById('tk').innerHTML=one+one;
+
+const col={igaming:"#ff5a3c",web3:"#4a6bff",agency:"#9b6bff"};
+const jobs=[
+{y:"2025",v:"igaming",t:"SMM Manager / Community Manager (Senior)",c:"iGaming (NDA) · US sweepstakes casino",d:"Apr 2025 – Aug 2026",ch:["USA","Remote","Full-time"],
+f:"Social media and organic growth for a multi-brand US sweepstakes casino portfolio, focused on player acquisition, retention and measurable impact on deposits.",
+st:"Facebook, Instagram, Telegram, Reddit, email, onsite · Meta Business Suite, TGStat, Telemetr.io, Canva, CapCut, Figma",
+b:["Ran social media strategy and daily channel management for several sweepstakes brands at once","Built acquisition and retention content: welcome offers, bonus promos, comeback posts, VIP and event announcements","Planned seasonal campaigns, product launches and giveaways together with design and marketing","Created casino content: promo posts, banners, short-form video and interactive stories","Worked with media buying, CRM and BI so social campaigns fit into the overall funnel","Handled player communication in English and Ukrainian, including redemption and withdrawal questions and negative feedback"],
+r:["Built a Telegram growth strategy on welcome bonuses, cross-brand promotion and lottery formats","Created a system of 11 push-post formats for acquisition and retention","Produced template sets for Facebook, Instagram, Telegram, email and onsite placements","Wrote the social metrics spec for the BI dashboard: followers, engagement, link clicks, sessions, deposits","Flagged UTM storage at registration as the requirement for linking social activity to deposits"]},
+{y:"2024",v:"igaming",t:"SMM Manager (Middle)",c:"iGaming (NDA) · Multi-GEO casino",d:"Apr 2024 – Apr 2025",ch:["Asia","LATAM","Europe","MENA","Remote"],
+f:"Social presence for a casino project entering four regions, with content and campaigns adapted to each local audience.",
+st:"Instagram, Facebook, Telegram, X · Canva, CapCut, Figma, Meta Business Suite",
+b:["Managed social channels for four regions, adapting content, tone and offers to each market","Produced promo and educational content: how-to guides, game reviews, bonus explainers, local offers","Planned engagement campaigns, community challenges and interactive activities for retention","Built content around local holidays, sports events and seasonal promos","Generated ideas for visuals and short-form video with design and video teams","Supported product releases and special offers with synced rollouts across all channels","Tracked performance per region and shifted content toward what each audience reacted to"],
+r:["Consistent brand messaging in four regions with local content instead of translated copies","A repeatable process for launching promos across channels in sync with product releases"]},
+{y:"2022",v:"web3",t:"Community Manager",c:"Mercure DAO",d:"Oct 2022 – Apr 2024",ch:["Telegram","Full-time","Remote"],
+f:"Community growth and retention for a DAO, covering the full member lifecycle from first visit to long-term activity.",
+st:"Telegram, X, Discord · Telegram bots, TGStat, Notion, Canva",
+b:["Grew and managed Telegram communities from early stage to thousands of active members","Built the onboarding flow: welcome messages, pinned guides, FAQs and first-step tasks for new members","Supported product launches with announcement scripts, FAQs and awareness campaigns","Launched bot-based campaigns and gamified mechanics: referral programs, quests and point systems","Ran contests, AMAs and polls to keep engagement high between launches","Collected community feedback and turned it into recommendations for product and marketing","Moderated chats around the clock, handled conflicts and kept trust during market drops","Wrote scripts and social concepts that drove organic growth"],
+r:["A full community lifecycle from onboarding to retention, run on gamified mechanics","Feedback loop from the community to the product team through regular reports"]},
+{y:"2021",v:"agency",t:"SMM & Community Lead",c:"Hot Killers",d:"Apr 2021 – Oct 2022",ch:["Multi-client","Full-time","Remote"],
+f:"Agency work leading social media and communities for several client brands at the same time.",
+st:"Instagram, Facebook, Telegram, X · Meta Ads, Canva, Figma, Notion, Trello",
+b:["Built social strategies for each client: target audience, content pillars, calendars and KPIs","Managed client accounts: copy, visuals, scheduling and brand consistency","Grew communities from scratch with creative activations and daily interaction","Ran paid ads and promotions to grow reach, followers and conversions","Found and managed influencers and KOLs: outreach, negotiation, deliverables","Organized online events, giveaways and offline meetups","Handled comments, DMs and support inquiries for client brands","Analyzed metrics and prepared monthly performance reports with recommendations"]},
+{y:"2020",v:"web3",t:"Copywriter / SMM Manager",c:"Match Chain",d:"Oct 2020 – Apr 2021",ch:["Telegram","Discord","Part-time"],
+f:"Social strategy, copy and community management for a blockchain project.",
+st:"Telegram, Discord, X · Telegram and Discord bots, Canva",
+b:["Developed the social strategy from scratch: content pillars, posting schedule, growth targets","Wrote announcements, educational posts and promo copy","Managed Telegram and Discord communities with daily discussions and curated content","Handled user support and moderation","Ran paid ads and promo campaigns, tracked results and adjusted tactics","Worked with influencers and crypto KOLs on outreach and partnerships","Organized online and offline events for the community"]},
+{y:"2020",v:"igaming",t:"Marketing & Community Manager",c:"Snegbet · Crypto betting",d:"Apr 2020 – Oct 2020",ch:["Crypto betting","Full-time","Remote"],
+f:"Marketing and community for a crypto betting product, from strategy to budget and reporting.",
+st:"Telegram, X, Instagram · paid social, affiliate networks",
+b:["Built and ran the marketing strategy for a crypto betting product","Planned and managed content calendars across social channels","Launched and optimized paid campaigns for user acquisition","Worked with designers and copywriters on creatives and landing pages","Set up partnerships with influencers and affiliate networks","Coordinated promos, bonuses and seasonal campaigns","Researched competitors and the market in the iGaming and crypto niche","Managed the marketing budget and reported ROI"]},
+{y:"2019",v:"web3",t:"SMM Manager",c:"AlphaGuilty",d:"Sep 2019 – Apr 2020",ch:["Twitter/X","Telegram","Discord"],
+f:"Social growth and community operations for a crypto project.",
+st:"X, Telegram, Discord · bots, Notion, Trello, Monday",
+b:["Grew the Twitter account against KPIs","Created and moderated Telegram and Discord chats","Set up bots for moderation, onboarding and activity","Developed community strategies and kept chat activity high","Worked with influencers on promotion","Ran team workflows in Notion, Trello and Monday"]},
+{y:"2019",v:"web3",t:"Community Manager",c:"AlphaGuilty",d:"Apr 2019 – Sep 2019",ch:["Community","Full-time"],
+f:"Early-stage community building for a crypto project.",
+st:"Telegram, X · Canva",
+b:["Created ambassador programs to grow the community through members","Organized AMA sessions with the team","Ran contests and distributed blockchain rewards","Designed banners and social visuals","Contributed to the marketing strategy"]},
+{y:"2018",v:"web3",t:"Researcher / Analyst",c:"AroundB Web3 Marketing Agency",d:"Oct 2018 – Apr 2019",ch:["Research","Part-time","Remote"],
+f:"Market research support for a Web3 marketing agency.",
+st:"Research, reporting",
+b:["Researched crypto and Web3 markets","Analyzed competitors and industry trends","Collected data for marketing campaigns","Prepared short market and competitor reports","Tracked new crypto projects and updates for the team"]},
+{y:"2018",v:"web3",t:"Chat Moderator",c:"Signifty",d:"Apr 2018 – Oct 2018",ch:["Moderation","Part-time"],
+f:"Where it started: day-to-day moderation of a crypto community.",
+st:"Telegram",
+b:["Moderated community chats and kept discussions active","Answered user questions and helped with basic issues","Removed spam and enforced community rules","Collected user feedback and reported issues to the team"]}];
+const tl=document.getElementById('tl');
+const render=f=>{const list=jobs.filter(j=>f==="all"||j.v===f);const ys=[...new Set(list.map(j=>j.y))];
+tl.innerHTML=ys.map(y=>`<div class="yr"><h3>${esc(y)}</h3><div class="jobs">${list.filter(j=>j.y===y).map(j=>`<article class="job"><div class="jt"><h4>${esc(j.t)}</h4><span class="dates">${esc(j.d)}</span></div><div class="co"><i style="background:${col[j.v]}">${esc(j.c.trim()[0])}</i>${esc(j.c)}</div><div class="chips">${j.ch.map(x=>`<span>${esc(x)}</span>`).join('')}</div><p class="fo">${esc(j.f)}</p><div class="st"><b>Stack</b> ${esc(j.st)}</div><h5 class="lb">Responsibilities</h5><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${j.r?`<div class="jr"><h5 class="lb">Results</h5><ul>${j.r.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}</article>`).join('')}</div></div>`).join('')};
+render("all");
+const btns=document.querySelectorAll('.filters button');
+btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f)}));
+
+const cs=[
+{i:"tg",tg:["iGaming","Telegram","Sweepstakes"],t:"Telegram growth system for a US sweepstakes casino",s:"Telegram had to work as both an acquisition and a retention channel for a multi-brand US portfolio. Posts were made one by one, with no system behind them and no clear reason for a player to subscribe and stay.",d:"Built the growth strategy around three hooks: welcome bonuses for new subscribers, cross-promotion between the brands in the portfolio, and lottery formats that give people a reason to check the channel every day. Then designed 11 push-post formats, each with its own goal: first deposit, comeback, VIP, event, giveaway and more.",r:"A ready-to-run content system the team uses for Telegram, with matching templates for Facebook, Instagram, email and onsite placements. New posts are now built from formats, not from scratch."},
+{i:"bi",tg:["iGaming","Analytics","BI"],t:"Connecting social media to deposits",s:"Social activity had no measurable link to product results. The team could report followers and likes, but not whether social brought players who actually deposit.",d:"Wrote the metrics specification for the BI dashboard together with the BI specialist: followers, comments, likes, link clicks, active sessions and deposits per channel. During the work I found the main gap: UTM parameters were not stored at registration, so the link between a click and a deposit was lost. I flagged it as a hard requirement for the product team.",r:"Social is now tracked against sessions and deposits instead of likes alone, and the team can see which channels and formats bring paying players."},
+{i:"dao",tg:["Web3","Gamification","Bots"],t:"Gamified community for a DAO",s:"The DAO needed members who stay active after joining, not just a growing headcount. Most new members read the pinned post and went silent.",d:"Launched bot-based mechanics: referral programs, quests and point systems that reward real activity. Added regular contests, AMAs and polls, and turned the feedback into short reports for the product team. Moderated chats so launches and market dips didn't turn into panic.",r:"A full community lifecycle from onboarding to retention, with members who take part in quests and feedback flowing back into product decisions."},
+{i:"geo",tg:["iGaming","Multi-GEO","Content"],t:"One casino brand, four regions",s:"A casino project was entering Asia, LATAM, Europe and MENA. Each region has its own games, payment habits, holidays and humor, and one global content plan didn't fit any of them.",d:"Adapted content and tone per market: local offers, how-to guides, game reviews and engagement challenges. Built campaigns around local events and rolled out product releases in sync across all channels, so the brand said the same thing everywhere in its own local voice.",r:"Consistent brand messaging across four regions, with content built for each local audience instead of translated copies."}];
+const art={
+tg:`<rect width="640" height="280" fill="#e9eeff"/><circle cx="540" cy="40" r="150" fill="#4a6bff" opacity=".25"/><g transform="translate(70 40)"><rect width="200" height="220" rx="24" fill="#ffffff"/><rect x="16" y="20" width="120" height="34" rx="12" fill="#4a6bff"/><rect x="60" y="66" width="124" height="34" rx="12" fill="#ff5a3c"/><rect x="16" y="112" width="140" height="34" rx="12" fill="#4a6bff"/><rect x="60" y="158" width="100" height="34" rx="12" fill="#c9d2f5"/></g><g transform="translate(330 70)"><circle cx="90" cy="70" r="70" fill="#4a6bff"/><path d="M52 72l70-28-12 62-20-16-12 12-2-18 30-28-38 22z" fill="#fff"/></g><g font-family="Unbounded" font-size="14" fill="#fff"><rect x="470" y="200" width="120" height="40" rx="20" fill="#ff5a3c"/><text x="530" y="225" text-anchor="middle">11 formats</text></g>`,
+bi:`<rect width="640" height="280" fill="#eafaf2"/><circle cx="100" cy="260" r="160" fill="#2fd37a" opacity=".12"/><g transform="translate(70 50)"><rect width="500" height="190" rx="20" fill="#ffffff"/><g fill="#2fd37a"><rect x="40" y="120" width="40" height="50" rx="6"/><rect x="100" y="96" width="40" height="74" rx="6"/><rect x="160" y="70" width="40" height="100" rx="6"/><rect x="220" y="44" width="40" height="126" rx="6"/></g><path d="M300 140 C340 130 360 80 400 86 S450 40 470 30" stroke="#ff5a3c" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="470" cy="30" r="8" fill="#ff5a3c"/><rect x="300" y="160" width="60" height="10" rx="5" fill="#4a6bff"/><rect x="370" y="160" width="40" height="10" rx="5" fill="#c9d2f5"/></g>`,
+dao:`<rect width="640" height="280" fill="#eef1ff"/><circle cx="320" cy="140" r="120" fill="#4a6bff" opacity=".14"/><g stroke="#b9c2e6" stroke-width="2"><path d="M320 140L180 70M320 140L460 70M320 140L170 210M320 140L470 210M320 140L320 40M180 70L170 210M460 70L470 210"/></g><circle cx="320" cy="140" r="36" fill="#4a6bff"/><path d="M320 120l14 20-14 20-14-20z" fill="#fff"/><g><circle cx="180" cy="70" r="20" fill="#ff5a3c"/><circle cx="460" cy="70" r="20" fill="#ffc53d"/><circle cx="170" cy="210" r="20" fill="#2fd37a"/><circle cx="470" cy="210" r="20" fill="#ff8ab3"/><circle cx="320" cy="40" r="16" fill="#9fb0ff"/></g><g font-family="Unbounded" font-size="12" fill="#0b0c12" text-anchor="middle"><text x="180" y="75">+50</text><text x="460" y="75">Q</text><text x="170" y="215">XP</text></g>`,
+geo:`<rect width="640" height="280" fill="#fff1ec"/><circle cx="320" cy="140" r="110" fill="#ff5a3c" opacity=".15"/><circle cx="320" cy="140" r="90" fill="#ffffff" stroke="#ff5a3c" stroke-width="3"/><ellipse cx="320" cy="140" rx="40" ry="90" fill="none" stroke="#ff5a3c" stroke-width="2"/><path d="M230 140h180M244 95h152M244 185h152" stroke="#ff5a3c" stroke-width="2"/><g font-family="Inter" font-size="13" font-weight="600" fill="#fff"><rect x="70" y="50" width="80" height="32" rx="16" fill="#4a6bff"/><text x="110" y="71" text-anchor="middle">Asia</text><rect x="480" y="56" width="90" height="32" rx="16" fill="#ffc53d"/><text x="525" y="77" text-anchor="middle" fill="#0b0c12">Europe</text><rect x="60" y="196" width="90" height="32" rx="16" fill="#2fd37a"/><text x="105" y="217" text-anchor="middle" fill="#0b0c12">LATAM</text><rect x="490" y="200" width="80" height="32" rx="16" fill="#ff5a3c"/><text x="530" y="221" text-anchor="middle">MENA</text></g>`};
+document.getElementById('cs').innerHTML=cs.map(c=>`<article class="case"><svg viewBox="0 0 640 280" aria-hidden="true">${art[c.i]}</svg><div class="ctags">${c.tg.map(x=>`<span>${esc(x)}</span>`).join('')}</div><h3>${esc(c.t)}</h3><div><h5>Situation</h5><p>${esc(c.s)}</p></div><div><h5>What I did</h5><p>${esc(c.d)}</p></div><div class="r"><h5>Results</h5><p>${esc(c.r)}</p></div></article>`).join('');
+
+const sk=[["Platforms",["Telegram","Discord","Instagram","Facebook","X (Twitter)","Reddit"]],["Community",["Moderation","Onboarding","Retention","AMAs","Ambassadors","Bot campaigns"]],["Marketing",["Content strategy","Acquisition","Retention","Influencers & KOLs","Affiliates","Copywriting"]],["Analytics",["Meta Business Suite","TGStat","Telemetr.io","UTM tracking","Reports"]],["Content & AI",["Canva","CapCut","Figma","OBS","Midjourney","ElevenLabs","ChatGPT","Claude"]],["Workflow",["Notion","Trello","Monday"]]];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div class="grp"><h3>${esc(h)}</h3><div class="tags">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const sym=[["7","#ff5a3c"],["$","#2fd37a"],["★","#ffc53d"]];
+document.getElementById('reels').innerHTML=sym.map((q,i)=>`<rect x="${22+i*102}" y="26" width="92" height="124" rx="14" fill="#fff"/><text x="${68+i*102}" y="112" text-anchor="middle" font-family="Unbounded" font-weight="800" font-size="64" fill="${q[1]}">${q[0]}</text>`).join('');
+document.getElementById('chipsS').innerHTML=[[90,250,"#ffc53d"],[130,270,"#4a6bff"],[560,110,"#ffc53d"]].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="22" fill="${c}"/><circle cx="${x}" cy="${y}" r="14" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="5 4"/>`).join('');
+document.getElementById('chain').innerHTML=[0,1,2,3].map(i=>{const x=70+i*135,y=i%2?150:110;return `${i?`<path d="M${x-55} ${(i-1)%2?190:150} L${x} ${y+40}" stroke="#4a6bff" stroke-width="6" stroke-linecap="round"/>`:''}<rect x="${x}" y="${y}" width="96" height="80" rx="16" fill="${i===3?'#ff5a3c':'#ffffff'}" stroke="#4a6bff" stroke-width="2"/><rect x="${x+16}" y="${y+18}" width="56" height="8" rx="4" fill="#9fb0ff"/><rect x="${x+16}" y="${y+34}" width="40" height="8" rx="4" fill="#c9d2f5"/><rect x="${x+16}" y="${y+52}" width="64" height="10" rx="5" fill="${i===3?'#fff':'#4a6bff'}"/>`}).join('');
+
+const cl=["#ff5a3c","#4a6bff","#ffc53d","#2fd37a","#9fb0ff","#ff8ab3","#4a6bff","#ff5a3c","#2fd37a"];
+document.getElementById('orbit').innerHTML=cl.map((c,i)=>{const a=i/cl.length*Math.PI*2,R=i%2?190:130,x=220+R*Math.cos(a),y=220+R*Math.sin(a),r=i%3?11:15;return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r+4}" fill="#ffffff"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${c}"/><circle cx="${x.toFixed(1)}" cy="${(y-r*.25).toFixed(1)}" r="${(r*.34).toFixed(1)}" fill="#14172a" opacity=".3"/>`}).join('');
+}
+</script>
+</body>
+</html>
